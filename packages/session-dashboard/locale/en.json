@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session dashboard",
+    "description": "Open the dashboard from its sidebar icon to browse every session by workspace: running and waiting sessions lead, the rest follow by recent activity. Click a card to open that session; the back button in its header returns to the dashboard."
+  }
+}

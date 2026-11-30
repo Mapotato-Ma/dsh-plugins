@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Composer input history",
+    "description": "Recalls earlier sent messages into the composer with Alt+Up, and steps back with Alt+Down. Each Session keeps its own list of the last 20 messages in this browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}

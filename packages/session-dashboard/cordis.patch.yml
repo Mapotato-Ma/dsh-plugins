@@ -1,0 +1,3 @@
+- insert:
+    - id: session-dashboard
+      name: '@local/session-dashboard'

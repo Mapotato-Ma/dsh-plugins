@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "输入历史回填",
+    "description": "在输入框里按 Alt+↑ 回填上一条已发送的消息，Alt+↓ 往回翻；每个会话各自保留最近 20 条。",
+    "detail": "docs/DETAIL.md"
+  }
+}
